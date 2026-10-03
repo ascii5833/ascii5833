@@ -81,19 +81,17 @@ I worked on the data processing and feature engineering, trained Random Forest a
 
 ---
 
-**Spatial Visual Reasoning**
+**[Graphiz(Spatial Visual Reasoning)](https://github.com/ascii5833/Graphiz)**
 
-A personal project I'm currently working on around computer vision and graph-based reasoning.
+A computer vision project exploring spatial reasoning over graph images using Vision Transformers. I generated synthetic graph images and corresponding question-answer pairs with NetworkX, covering tasks such as shortest-path distance, path existence, and the number of steps between nodes.
 
-The idea is to generate graph representations from images and use them to answer questions about relationships between nodes, whether two nodes are connected, paths between nodes, and shortest distances.
+The project uses a Swin Transformer to extract visual representations from the graph images and combines them with BERT-based question embeddings to predict the answer. I implemented and trained a Swin Transformer architecture from scratch, investigated class imbalance and dataset design, tracked experiments with MLflow, and compared the custom model with pretrained Swin-Tiny and Swin-Base models.
 
-I'm experimenting with combining visual models with graph and transformer-based approaches for this.
-
-**Python · PyTorch · NetworkX · Computer Vision · Transformers**
+** Python · PyTorch · NetworkX · Swin Transformer · BERT · Computer Vision · MLflow **
 
 ---
 
-**[Intelligent Vehicle Recognition System](https://github.com/ascii5833)**
+**Intelligent Vehicle Recognition System**
 
 My Master's thesis project, focused on building a vehicle recognition pipeline using several computer vision models together.
 
@@ -105,7 +103,7 @@ The work was published at Springer in 2025.
 
 ---
 
-**[SciEmbed](https://github.com/ascii5833)**
+**[SciEmbed](https://github.com/ascii5833/SciEmbed)**
 
 A semantic search project for finding related scientific papers using document embeddings.
 
@@ -117,7 +115,7 @@ Results included **0.8895 MRR**, **0.855 Recall@1**, and **0.932 Recall@5**.
 
 ---
 
-**[PhytoMonk](https://github.com/ascii5833)**
+**[PhytoMonk](https://github.com/ascii5833/PhytoMonk)**
 
 One of my earlier computer vision projects, focused on estimating disease severity in plant leaves.
 
